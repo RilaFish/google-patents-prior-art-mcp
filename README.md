@@ -8,6 +8,8 @@ Zero-dependency Node.js CLI and stdio **Model Context Protocol (MCP)** server wr
 
 Search, extract, and enrich global patents and prior art across **USPTO (US)**, **EPO (EP)**, **WIPO/PCT (WO)**, **CNIPA (CN)**, **JPO (JP)**, **KIPO (KR)**, **DPMA (DE)**, and **UKIPO (GB)** via **Google Patents** — returning full abstracts, **independent & full claims**, CPC classification codes, assignees, inventors, backward/forward citations (with `examinerCited` flags), legal status, expiration dates, direct PDF links, and AI/RAG Markdown prior-art briefs.
 
+![Google Patents and Prior-Art Claims MCP Preview](https://rilafish.github.io/assets/previews/google-patents-prior-art-mcp-preview.png)
+
 ## Quick Start
 
 ### 1. Hosted Apify MCP (Recommended — Zero Local Install)
