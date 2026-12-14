@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "google-patents-prior-art": {
+      "url": "https://mcp.apify.com/?actors=rilafish/google-patents-prior-art-mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

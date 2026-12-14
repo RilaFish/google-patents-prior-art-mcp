@@ -1,0 +1,51 @@
+{
+  "name": "google-patents-prior-art-mcp",
+  "mcpName": "io.github.RilaFish/google-patents-prior-art-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & Stdio MCP Server for global Google Patents & prior-art claims intelligence powered by Apify.",
+  "type": "module",
+  "license": "MIT",
+  "author": "RilaFish",
+  "bin": {
+    "google-patents-prior-art-mcp": "bin/cli.mjs",
+    "patents-prior-art-mcp": "bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "examples/",
+    "LICENSE",
+    "README.md",
+    "server.json",
+    "glama.json",
+    "mcp-config.example.json"
+  ],
+  "scripts": {
+    "start": "node bin/cli.mjs --mcp",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RilaFish/google-patents-prior-art-mcp.git"
+  },
+  "homepage": "https://apify.com/rilafish/google-patents-prior-art-mcp",
+  "bugs": {
+    "url": "https://github.com/RilaFish/google-patents-prior-art-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "google-patents",
+    "patents",
+    "prior-art",
+    "patent-claims",
+    "cpc",
+    "intellectual-property",
+    "citations",
+    "rag",
+    "apify"
+  ]
+}
