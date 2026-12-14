@@ -92,7 +92,7 @@ View this server on the [Glama MCP Directory](https://glama.ai/mcp/servers/RilaF
 
 ## Related B2B & Research MCP Servers
 
-Explore the full 6-tool RilaFish MCP suite and interactive 1-click config generator at **[rilafish.github.io](https://rilafish.github.io/)**:
+Explore the full 7-tool RilaFish MCP suite and interactive 1-click config generator at **[rilafish.github.io](https://rilafish.github.io/)**:
 
 | Product | Pricing | Apify Store | GitHub MCP Repo | Hosted MCP |
 | --- | --- | --- | --- | --- |
@@ -102,6 +102,7 @@ Explore the full 6-tool RilaFish MCP suite and interactive 1-click config genera
 | **Shopify App Store Scraper — Pricing, Emails & Reviews MCP** | `$3.50 / 1K records` | [Apify Store](https://apify.com/rilafish/shopify-app-store-leads-mcp) | [GitHub](https://github.com/RilaFish/shopify-app-store-leads-mcp) | `https://mcp.apify.com/?actors=rilafish/shopify-app-store-leads-mcp` |
 | **Academic Research, PubMed, arXiv & OpenAlex Papers MCP** | `$2.00 / 1K papers` | [Apify Store](https://apify.com/rilafish/academic-research-papers-mcp) | [GitHub](https://github.com/RilaFish/academic-research-papers-mcp) | `https://mcp.apify.com/?actors=rilafish/academic-research-papers-mcp` |
 | **Google Patents & Prior-Art Claims MCP** | `$5.00 / 1K patents` | [Apify Store](https://apify.com/rilafish/google-patents-prior-art-mcp) | [GitHub](https://github.com/RilaFish/google-patents-prior-art-mcp) | `https://mcp.apify.com/?actors=rilafish/google-patents-prior-art-mcp` |
+| **SEC Form D Startup Funding & VC Deal Leads MCP** | `$4.00 / 1K filings` | [Apify Store](https://apify.com/rilafish/sec-form-d-funding-leads-mcp) | [GitHub](https://github.com/RilaFish/sec-form-d-funding-leads-mcp) | `https://mcp.apify.com/?tools=rilafish/sec-form-d-funding-leads-mcp` |
 
 ## Links & License
 
