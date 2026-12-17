@@ -3,6 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Apify Actor](https://img.shields.io/badge/Apify-rilafish%2Fgoogle--patents--prior--art--mcp-purple)](https://apify.com/rilafish/google-patents-prior-art-mcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/RilaFish/google-patents-prior-art-mcp/badges/score.svg)](https://glama.ai/mcp/servers/RilaFish/google-patents-prior-art-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rilafish-google-patents-prior-art-mcp-911a77ae/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rilafish-google-patents-prior-art-mcp-911a77ae)
+
 
 Zero-dependency Node.js CLI and stdio **Model Context Protocol (MCP)** server wrapping the hosted Apify Actor [`rilafish/google-patents-prior-art-mcp`](https://apify.com/rilafish/google-patents-prior-art-mcp).
 
