@@ -3,8 +3,17 @@
   "name": "io.github.RilaFish/google-patents-prior-art-mcp",
   "title": "Google Patents & Prior-Art Claims MCP",
   "description": "Search global patents & prior art with abstracts, independent claims, CPC codes, citations & PDFs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/rilafish/google-patents-prior-art-mcp",
+  "icons": [
+    {
+      "src": "https://rilafish.dev/assets/icons/google-patents-prior-art-mcp.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/RilaFish/google-patents-prior-art-mcp",
     "source": "github"
