@@ -35,7 +35,7 @@ test('parseCliArgs parses search filters, direct patents, and flags cleanly', ()
         '--max-items',
         '8',
         '--only-new',
-        '--state-key',
+        '--state-store-name',
         'battery-watch',
         '--markdown',
     ]);
@@ -53,7 +53,10 @@ test('parseCliArgs parses search filters, direct patents, and flags cleanly', ()
     assert.equal(parsed.input.includeCitations, false);
     assert.equal(parsed.input.maxItems, 8);
     assert.equal(parsed.input.onlyNew, true);
-    assert.equal(parsed.input.stateKey, 'battery-watch');
+    assert.equal(parsed.input.stateStoreName, 'battery-watch');
+
+    const legacyParsed = parseCliArgs(['--state-key', 'legacy-watch']);
+    assert.equal(legacyParsed.input.stateStoreName, 'legacy-watch');
 });
 
 test('MCP initialize and tools/list expose both patent tools cleanly', async () => {

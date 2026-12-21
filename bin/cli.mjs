@@ -91,12 +91,12 @@ export const TOOL_DEFINITIONS = [
                 onlyNew: {
                     type: 'boolean',
                     default: false,
-                    description: 'Skip patentNumbers already delivered in earlier runs using stateKey.',
+                    description: 'Skip patentNumbers already delivered in earlier runs using stateStoreName.',
                 },
-                stateKey: {
+                stateStoreName: {
                     type: 'string',
                     default: 'SEEN_PATENTS',
-                    description: 'Persistent Key-Value Store deduplication key when onlyNew=true.',
+                    description: 'Persistent Key-Value Store deduplication state identifier when onlyNew=true.',
                 },
             },
         },
@@ -159,7 +159,7 @@ OPTIONS:
   --no-citations              Omit citation detail lists (keeps citedPatentsCount & citedByCount)
   --max-items <n>             Max patents to deliver (default: 10)
   --only-new                  Skip patents seen in earlier runs
-  --state-key <key>           Deduplication state key (default: SEEN_PATENTS)
+  --state-store-name <name>   Deduplication state identifier (default: SEEN_PATENTS)
   --markdown                  Print priorArtBriefMarkdown summaries instead of raw JSON
   --help, -h                  Show this help
 
@@ -254,8 +254,9 @@ export function parseCliArgs(argv) {
             case '--only-new':
                 opts.input.onlyNew = true;
                 break;
+            case '--state-store-name':
             case '--state-key':
-                opts.input.stateKey = next();
+                opts.input.stateStoreName = next();
                 break;
             default:
                 break;
