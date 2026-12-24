@@ -8,7 +8,7 @@ Zero-dependency Node.js CLI and stdio **Model Context Protocol (MCP)** server wr
 
 Search, extract, and enrich global patents and prior art across **USPTO (US)**, **EPO (EP)**, **WIPO/PCT (WO)**, **CNIPA (CN)**, **JPO (JP)**, **KIPO (KR)**, **DPMA (DE)**, and **UKIPO (GB)** via **Google Patents** — returning full abstracts, **independent & full claims**, CPC classification codes, assignees, inventors, backward/forward citations (with `examinerCited` flags), legal status, expiration dates, direct PDF links, and AI/RAG Markdown prior-art briefs.
 
-![Google Patents and Prior-Art Claims MCP Preview](https://rilafish.github.io/assets/previews/google-patents-prior-art-mcp-preview.png)
+![Google Patents and Prior-Art Claims MCP Preview](https://rilafish.dev/assets/previews/google-patents-prior-art-mcp-preview.png)
 
 ## Quick Start
 
@@ -94,7 +94,7 @@ View this server on the [Glama MCP Directory](https://glama.ai/mcp/servers/RilaF
 
 ## Related B2B & Research MCP Servers
 
-Explore the full 7-tool RilaFish MCP suite and interactive 1-click config generator at **[rilafish.github.io](https://rilafish.github.io/)**:
+Explore the full 7-tool RilaFish MCP suite and interactive 1-click config generator at **[rilafish.dev](https://rilafish.dev/)**:
 
 | Product | Pricing | Apify Store | GitHub MCP Repo | Hosted MCP |
 | --- | --- | --- | --- | --- |
@@ -108,7 +108,7 @@ Explore the full 7-tool RilaFish MCP suite and interactive 1-click config genera
 
 ## Links & License
 
-- **Docs & Config Generator:** <https://rilafish.github.io/google-patents-prior-art-mcp/>
+- **Docs & Config Generator:** <https://rilafish.dev/google-patents-prior-art-mcp/>
 - **GitHub Repository:** <https://github.com/RilaFish/google-patents-prior-art-mcp>
 - **Glama Directory:** <https://glama.ai/mcp/servers/RilaFish/google-patents-prior-art-mcp>
 - **Apify Store Actor:** <https://apify.com/rilafish/google-patents-prior-art-mcp>
